@@ -265,7 +265,7 @@
             ]
         },
         {
-            "pakku_id": "6lSvrPc5sCisgkZE",
+            "pakku_id": "lDoDPBg8O6gHPIt5",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -282,46 +282,47 @@
             },
             "files": [
                 {
-                    "type": "modrinth",
-                    "file_name": "fabric-api-0.169.3+26.4.jar",
-                    "mc_versions": [
-                        "26.4"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/QTMtwM7B/fabric-api-0.169.3+26.4.jar",
-                    "id": "QTMtwM7B",
-                    "parent_id": "P7dR8mSH",
-                    "hashes": {
-                        "sha512": "4c9ff353ab454881448714bbbeceff68578822fb18455b6f2cd980ab43b3398b00a4bae06957c7f9bdc9ae3b800f27968530100f810eb194cb45cb32245b2f55",
-                        "sha1": "ede5bb9554c0e693211e94fd600bc047c40cc0f4"
-                    },
-                    "required_dependencies": [],
-                    "size": 1838436,
-                    "date_published": "2026-12-09T13:07:12.407783Z"
-                },
-                {
                     "type": "curseforge",
-                    "file_name": "fabric-api-0.169.3-26.4.jar",
+                    "file_name": "fabric-api-0.169.3-26.4.1.jar",
                     "mc_versions": [
                         "26.4"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10162/437/fabric-api-0.169.3-26.4.jar",
-                    "id": "10162437",
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/10188/573/fabric-api-0.169.3-26.4.1.jar",
+                    "id": "10188573",
                     "parent_id": "306612",
                     "hashes": {
-                        "sha1": "ede5bb9554c0e693211e94fd600bc047c40cc0f4",
-                        "md5": "07c8bdf102234384e0ceff022f7c9db2"
+                        "sha1": "c78fa309a80ee1b928fd17342a180045b8813752",
+                        "md5": "e0068213d7d7b8a4528d5edf667bc90b"
                     },
                     "required_dependencies": [],
-                    "size": 1838436,
-                    "date_published": "2026-12-09T13:07:03.013Z"
+                    "size": 1838714,
+                    "date_published": "2026-12-10T13:31:30.003Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "fabric-api-0.169.3+26.4.1.jar",
+                    "mc_versions": [
+                        "26.4.1-rc-1",
+                        "26.4"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/s9L6Wwgj/fabric-api-0.169.3+26.4.1.jar",
+                    "id": "s9L6Wwgj",
+                    "parent_id": "P7dR8mSH",
+                    "hashes": {
+                        "sha512": "52c7b3b5d2e330263b360bce39d0f58d3455791533c7cdc9c2a85fc788be95f5676d94adca997102656cb8d2eb71187ab46ea292f0ff95dba7302c8cc11c5280",
+                        "sha1": "c78fa309a80ee1b928fd17342a180045b8813752"
+                    },
+                    "required_dependencies": [],
+                    "size": 1838714,
+                    "date_published": "2026-12-10T13:31:44.381505Z"
                 }
             ]
         },
@@ -648,6 +649,72 @@
                     ],
                     "size": 897364,
                     "date_published": "2026-12-09T04:56:51.600Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "1DRjy5OCfvSfUPiQ",
+            "pakku_links": [
+                "lDoDPBg8O6gHPIt5"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "modernfix-mvus",
+                "modrinth": "modernfix-mvus"
+            },
+            "name": {
+                "curseforge": "ModernFix-mVUS",
+                "modrinth": "ModernFix-mVUS"
+            },
+            "id": {
+                "curseforge": "1367508",
+                "modrinth": "TjSm1wrD"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "modernfix-5.27.21-build.2.jar",
+                    "mc_versions": [
+                        "26.4"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10183/745/modernfix-5.27.21-build.2.jar",
+                    "id": "10183745",
+                    "parent_id": "1367508",
+                    "hashes": {
+                        "sha1": "41b2376fb6221c5ca151d1e679701fd66fcae78f",
+                        "md5": "e22fc2caffa5309643148b706538e0b5"
+                    },
+                    "required_dependencies": [],
+                    "size": 1179904,
+                    "date_published": "2026-12-10T06:48:49.053Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "modernfix-5.27.21-build.2.jar",
+                    "mc_versions": [
+                        "26.4"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/lB1uuXj7/modernfix-5.27.21-build.2.jar",
+                    "id": "lB1uuXj7",
+                    "parent_id": "TjSm1wrD",
+                    "hashes": {
+                        "sha512": "7813aebb63c34ee8045d53f7bf675ab551fa41f2ab2ee1e63c4522e7156039f9a39fa7c3a558a0167b248a36722cd26f356608237915dad7bfe4bdbb932b1f05",
+                        "sha1": "41b2376fb6221c5ca151d1e679701fd66fcae78f"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1179904,
+                    "date_published": "2026-12-10T06:40:27.565565Z"
                 }
             ]
         },
