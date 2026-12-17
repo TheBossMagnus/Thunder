@@ -888,7 +888,8 @@
                     "type": "modrinth",
                     "file_name": "obe+26.4-1.3.0.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric",
