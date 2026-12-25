@@ -29,7 +29,8 @@
                     "type": "modrinth",
                     "file_name": "cloth-config-fabric-26.4.173.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
@@ -50,7 +51,8 @@
                     "type": "curseforge",
                     "file_name": "cloth-config-fabric-26.4.173.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
@@ -88,7 +90,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "c2me-fabric-mc26.4.1-0.4.2-alpha.0.170.jar",
+                    "file_name": "c2me-fabric-mc26.4.1-0.4.2-alpha.0.175.jar",
                     "mc_versions": [
                         "26.4.1"
                     ],
@@ -96,20 +98,20 @@
                         "fabric"
                     ],
                     "release_type": "alpha",
-                    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/1FcXloUB/c2me-fabric-mc26.4.1-0.4.2-alpha.0.170.jar",
-                    "id": "1FcXloUB",
+                    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/vzQuYLE3/c2me-fabric-mc26.4.1-0.4.2-alpha.0.175.jar",
+                    "id": "vzQuYLE3",
                     "parent_id": "VSNURh3q",
                     "hashes": {
-                        "sha512": "38307eafef91b3e79c71e503c8beae7c39d20cdbbe24ae9225a426c1ca0ed4f0cb5945eec15a5b399375e53d0e101c09f2d4bd28fe027b426a3034769477ab6c",
-                        "sha1": "c3a6d76b4d62cc8531f98218e647ac55c55ccd1c"
+                        "sha512": "d22b27eff03d3350028de4b85aa8df7e16e93653333af8230b9a1e65a01ccfe22ba529c6ee96dcd7711873f400d79f9de2af0981f8f6902e7197b5d9e3c02af0",
+                        "sha1": "c898d003cb7fbda3043f4c2567b2cdd3d735da79"
                     },
                     "required_dependencies": [],
-                    "size": 4959558,
-                    "date_published": "2026-12-17T17:12:41.310556Z"
+                    "size": 4960128,
+                    "date_published": "2026-12-22T06:18:15.520112Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "c2me-fabric-mc26.4.1-0.4.2-alpha.0.170.jar",
+                    "file_name": "c2me-fabric-mc26.4.1-0.4.2-alpha.0.175.jar",
                     "mc_versions": [
                         "26.4.1"
                     ],
@@ -117,16 +119,16 @@
                         "fabric"
                     ],
                     "release_type": "alpha",
-                    "url": "https://edge.forgecdn.net/files/10387/220/c2me-fabric-mc26.4.1-0.4.2-alpha.0.170.jar",
-                    "id": "10387220",
+                    "url": "https://edge.forgecdn.net/files/10518/539/c2me-fabric-mc26.4.1-0.4.2-alpha.0.175.jar",
+                    "id": "10518539",
                     "parent_id": "533097",
                     "hashes": {
-                        "sha1": "c3a6d76b4d62cc8531f98218e647ac55c55ccd1c",
-                        "md5": "d79691ccdc1f9083f32130def22cde05"
+                        "sha1": "c898d003cb7fbda3043f4c2567b2cdd3d735da79",
+                        "md5": "153528011765dde3d9fff82f5b7240b1"
                     },
                     "required_dependencies": [],
-                    "size": 4959558,
-                    "date_published": "2026-12-17T17:12:39.403Z"
+                    "size": 4960128,
+                    "date_published": "2026-12-22T06:18:12.737Z"
                 }
             ]
         },
@@ -151,7 +153,8 @@
                     "type": "modrinth",
                     "file_name": "ConfigManager-fabric-26.4-1.2.0.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric",
@@ -175,7 +178,8 @@
                     "type": "curseforge",
                     "file_name": "ConfigManager-fabric-26.4-1.2.0.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric",
@@ -285,29 +289,29 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fabric-api-0.169.5+26.4.1.jar",
+                    "file_name": "fabric-api-0.170.1+26.4.1.jar",
                     "mc_versions": [
-                        "26.4",
-                        "26.4.1"
+                        "26.4.1",
+                        "26.4"
                     ],
                     "loaders": [
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/tqkeSlzt/fabric-api-0.169.5+26.4.1.jar",
-                    "id": "tqkeSlzt",
+                    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/PBs6hru1/fabric-api-0.170.1+26.4.1.jar",
+                    "id": "PBs6hru1",
                     "parent_id": "P7dR8mSH",
                     "hashes": {
-                        "sha512": "18d5126a2fa03c64a53cb04f37f30e860a5aab08f90ab6bcae4ed15f3cf93458053cf95f7ea2ee9ea1e43395eff07c14c5b26e45fd353ae151a8e8d608ad5527",
-                        "sha1": "593ef52db83c79b428c8a14de4cfa5af4eb0f8d8"
+                        "sha512": "376b56e67cd1fba6d07580b5fe905e7a8ae9b624aa19ea5014cee05e077c72153f50a03b6c23dc8f3f28069c86418260149201a787eb21a7aed4c07852d0f5f4",
+                        "sha1": "d78a69488620b6a8b3cd890c750adc2ebd03b312"
                     },
                     "required_dependencies": [],
-                    "size": 1840049,
-                    "date_published": "2026-12-17T13:02:49.703327Z"
+                    "size": 1846734,
+                    "date_published": "2026-12-22T14:27:32.620610Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "fabric-api-0.169.5-26.4.1.jar",
+                    "file_name": "fabric-api-0.170.1-26.4.1.jar",
                     "mc_versions": [
                         "26.4",
                         "26.4.1"
@@ -316,16 +320,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10381/157/fabric-api-0.169.5-26.4.1.jar",
-                    "id": "10381157",
+                    "url": "https://edge.forgecdn.net/files/10526/160/fabric-api-0.170.1-26.4.1.jar",
+                    "id": "10526160",
                     "parent_id": "306612",
                     "hashes": {
-                        "sha1": "593ef52db83c79b428c8a14de4cfa5af4eb0f8d8",
-                        "md5": "4317d53859f1f6ad2813bbb0ef6dad04"
+                        "sha1": "d78a69488620b6a8b3cd890c750adc2ebd03b312",
+                        "md5": "723a9f032f46f7e9d1e059334633a9a7"
                     },
                     "required_dependencies": [],
-                    "size": 1840049,
-                    "date_published": "2026-12-17T13:02:39.157Z"
+                    "size": 1846734,
+                    "date_published": "2026-12-22T14:27:17.543Z"
                 }
             ]
         },
@@ -355,7 +359,8 @@
                         "26.1.2",
                         "26.2",
                         "26.3",
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
@@ -376,7 +381,8 @@
                     "type": "curseforge",
                     "file_name": "ferritecore-9.0.0-fabric.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
@@ -416,33 +422,11 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "Gnetum-4.7.0-26.4-fabric.jar",
-                    "mc_versions": [
-                        "26.4"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10298/623/Gnetum-4.7.0-26.4-fabric.jar",
-                    "id": "10298623",
-                    "parent_id": "1220460",
-                    "hashes": {
-                        "sha1": "e291178e393e944d3e885b7d154dc9726c1b62d4",
-                        "md5": "75f05b38897c3e7161d8f622228ea12b"
-                    },
-                    "required_dependencies": [
-                        "306612"
-                    ],
-                    "size": 110175,
-                    "date_published": "2026-12-14T08:05:01.463Z"
-                },
-                {
                     "type": "modrinth",
                     "file_name": "Gnetum-4.7.0+26.4-fabric.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
@@ -460,6 +444,30 @@
                     ],
                     "size": 110175,
                     "date_published": "2026-12-14T08:05:01.882154Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "Gnetum-4.7.0-26.4-fabric.jar",
+                    "mc_versions": [
+                        "26.4",
+                        "26.4.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10298/623/Gnetum-4.7.0-26.4-fabric.jar",
+                    "id": "10298623",
+                    "parent_id": "1220460",
+                    "hashes": {
+                        "sha1": "e291178e393e944d3e885b7d154dc9726c1b62d4",
+                        "md5": "75f05b38897c3e7161d8f622228ea12b"
+                    },
+                    "required_dependencies": [
+                        "306612"
+                    ],
+                    "size": 110175,
+                    "date_published": "2026-12-14T08:05:01.463Z"
                 }
             ]
         },
@@ -482,7 +490,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "ImmediatelyFast-Fabric-1.18.0+26.4.jar",
+                    "file_name": "ImmediatelyFast-Fabric-1.18.1+26.4.1.jar",
                     "mc_versions": [
                         "26.4",
                         "26.4.1"
@@ -492,20 +500,20 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/VMPIPJjH/ImmediatelyFast-Fabric-1.18.0+26.4.jar",
-                    "id": "VMPIPJjH",
+                    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/kzVmBemv/ImmediatelyFast-Fabric-1.18.1+26.4.1.jar",
+                    "id": "kzVmBemv",
                     "parent_id": "5ZwdcRci",
                     "hashes": {
-                        "sha512": "b17df2327e6053c9568cbee7bcd0f283b93f9520ebc70b5cfcd1499261ef8253d6216d932b1a288b561b2809c35804688df7f6948dae16f55a733d0b8be9895f",
-                        "sha1": "36d1c9a9efe160e0df613127f373d9b47af2b72d"
+                        "sha512": "8de058548547338b3a6f5ca79c2c7bb342df4397d370ec54208c9a43847200ba41bef22cba91cc1fbfc0f26b66ca201c3822442da1c6535a8bb13b5f8c978b6c",
+                        "sha1": "662ecca6a95afd7de683572729116885022c63e9"
                     },
                     "required_dependencies": [],
-                    "size": 105392,
-                    "date_published": "2026-12-08T20:30:37.580887Z"
+                    "size": 105395,
+                    "date_published": "2026-12-24T14:13:06.257140Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "ImmediatelyFast-Fabric-1.18.0-26.4.jar",
+                    "file_name": "ImmediatelyFast-Fabric-1.18.1-26.4.1.jar",
                     "mc_versions": [
                         "26.4",
                         "26.4.1"
@@ -515,16 +523,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10145/511/ImmediatelyFast-Fabric-1.18.0-26.4.jar",
-                    "id": "10145511",
+                    "url": "https://edge.forgecdn.net/files/10578/766/ImmediatelyFast-Fabric-1.18.1-26.4.1.jar",
+                    "id": "10578766",
                     "parent_id": "686911",
                     "hashes": {
-                        "sha1": "36d1c9a9efe160e0df613127f373d9b47af2b72d",
-                        "md5": "3eb9a6983a77e23330e12518eea4a6dc"
+                        "sha1": "662ecca6a95afd7de683572729116885022c63e9",
+                        "md5": "cdadfaa332eab6eeba9ba5bc7b635023"
                     },
                     "required_dependencies": [],
-                    "size": 105392,
-                    "date_published": "2026-12-08T20:30:36.213Z"
+                    "size": 105395,
+                    "date_published": "2026-12-24T14:13:05.233Z"
                 }
             ]
         },
@@ -549,7 +557,8 @@
                     "type": "modrinth",
                     "file_name": "Ixeris-4.7.1+26.4-fabric.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric",
@@ -571,7 +580,8 @@
                     "type": "curseforge",
                     "file_name": "Ixeris-4.7.1-26.4-fabric.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric",
@@ -678,53 +688,55 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "modmenu-22.0.0-rc.1.jar",
+                    "file_name": "modmenu-22.0.0-rc.3.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric",
                         "quilt"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/hlDwy5VJ/modmenu-22.0.0-rc.1.jar",
-                    "id": "hlDwy5VJ",
+                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/YGfRZrvk/modmenu-22.0.0-rc.3.jar",
+                    "id": "YGfRZrvk",
                     "parent_id": "mOgUt4GM",
                     "hashes": {
-                        "sha512": "b22f11533868624e29e2d5127e683b8f0bc85f1692b40a18c7830f230bb9e5ae4fbb6f25339eef5ce55f15628fd25f75faf45c4620ead34cb5dc666d57984763",
-                        "sha1": "d78afff988ee8d0a060485214e433d7b6e3fd486"
+                        "sha512": "98e752119c77a9bc2ff455edfff0c011ca7de94f3fc3121fb9cd397addb920d5d5196b64cd2d37f9ee87df4fa59a515b80ae58b7aa1a97e63554ce49b36e9db3",
+                        "sha1": "631068e0ecc6f3f5a012dbb0f05ffcbf47bc7dd6"
                     },
                     "required_dependencies": [
                         "eXts2L7r",
                         "P7dR8mSH"
                     ],
-                    "size": 897364,
-                    "date_published": "2026-12-09T04:56:48.527673Z"
+                    "size": 897775,
+                    "date_published": "2026-12-19T11:15:50.758980Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "modmenu-22.0.0-rc.1.jar",
+                    "file_name": "modmenu-22.0.0-rc.3.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric",
                         "quilt"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10155/875/modmenu-22.0.0-rc.1.jar",
-                    "id": "10155875",
+                    "url": "https://edge.forgecdn.net/files/10434/483/modmenu-22.0.0-rc.3.jar",
+                    "id": "10434483",
                     "parent_id": "308702",
                     "hashes": {
-                        "sha1": "d78afff988ee8d0a060485214e433d7b6e3fd486",
-                        "md5": "89ae1d4640d47b3210d4936c91b1d794"
+                        "sha1": "631068e0ecc6f3f5a012dbb0f05ffcbf47bc7dd6",
+                        "md5": "bbf335d72cf423c96acbec27351eab50"
                     },
                     "required_dependencies": [
-                        "306612",
-                        "1037459"
+                        "1037459",
+                        "306612"
                     ],
-                    "size": 897364,
-                    "date_published": "2026-12-09T04:56:51.600Z"
+                    "size": 897775,
+                    "date_published": "2026-12-19T11:15:53.073Z"
                 }
             ]
         },
@@ -750,47 +762,51 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "modernfix-5.27.21-build.3.jar",
+                    "file_name": "modernfix-fabric-5.29.1-build.2+mc26.4.1.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/TUEDNfZl/modernfix-5.27.21-build.3.jar",
-                    "id": "TUEDNfZl",
+                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/YwmIRr00/modernfix-fabric-5.29.1-build.2+mc26.4.1.jar",
+                    "id": "YwmIRr00",
                     "parent_id": "TjSm1wrD",
                     "hashes": {
-                        "sha512": "f56abbd1b2e5c3a1936862e37e7ee6fc6b649b34ffb3c48e269b982164a7b76f8a44aec758e4381943cff17b841b80805a0d8566d908b13afbfc2b90e86ecf00",
-                        "sha1": "0cb1d5618e10a5d39e1676effec351500b78278c"
+                        "sha512": "f272e892777fc3f753baef47dc39003fbd09d215e298174637e4b16d823d2f7a71b481ce6d3aaaf942c5cb021f6ea0ff6775d27040a99d0c0779063f06bfcd6e",
+                        "sha1": "eaa5b5b0740f20ec8cb42c10b98ace5f05753e18"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 1180444,
-                    "date_published": "2026-12-13T07:34:41.089388Z"
+                    "size": 1155359,
+                    "date_published": "2026-12-25T17:38:09.392240Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "modernfix-5.27.21-build.3.jar",
+                    "file_name": "modernfix-fabric-5.29.1-build.2-mc26.4.1.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10269/242/modernfix-5.27.21-build.3.jar",
-                    "id": "10269242",
+                    "url": "https://edge.forgecdn.net/files/10604/940/modernfix-fabric-5.29.1-build.2-mc26.4.1.jar",
+                    "id": "10604940",
                     "parent_id": "1367508",
                     "hashes": {
-                        "sha1": "0cb1d5618e10a5d39e1676effec351500b78278c",
-                        "md5": "6dcebd8c84f6049aa4d7327120cb1b2c"
+                        "sha1": "eaa5b5b0740f20ec8cb42c10b98ace5f05753e18",
+                        "md5": "a7913641c0f08935fdd742996407eb19"
                     },
-                    "required_dependencies": [],
-                    "size": 1180444,
-                    "date_published": "2026-12-13T07:34:50.797Z"
+                    "required_dependencies": [
+                        "306612"
+                    ],
+                    "size": 1155359,
+                    "date_published": "2026-12-25T17:38:09.203Z"
                 }
             ]
         },
@@ -886,7 +902,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "obe+26.4-1.3.0.jar",
+                    "file_name": "obe+26.4-1.3.5.jar",
                     "mc_versions": [
                         "26.4",
                         "26.4.1"
@@ -896,42 +912,43 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/nR8U6EuU/obe+26.4-1.3.0.jar",
-                    "id": "nR8U6EuU",
+                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/qFueWbjq/obe+26.4-1.3.5.jar",
+                    "id": "qFueWbjq",
                     "parent_id": "AtOSAunf",
                     "hashes": {
-                        "sha512": "de242be6fc2da15702e22e33fde51a11299341c54ba1dbc59ffdc30ca82c6bea37a39f55b20a6da813cb90a84f105b41759bdc79c4338b9027115bdcc358f28b",
-                        "sha1": "130fd2ca4197621bcd8b173576a4f41085c43422"
+                        "sha512": "f7bd7b807ac153b0effd00fc27e55ffb1ccf52d9224f9495c83df7431096c5c0403ec0e38963d44e43014421e9eaeb22e2a084aec4f789fc986876e1026f3d9f",
+                        "sha1": "961a893ba90a87851235afb7310806ce79083493"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 286782,
-                    "date_published": "2026-12-17T13:55:24.767456Z"
+                    "size": 291594,
+                    "date_published": "2026-12-22T12:42:07.911754Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "obe-26.4-1.3.0.jar",
+                    "file_name": "obe-26.4-1.3.5.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric",
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10383/43/obe-26.4-1.3.0.jar",
-                    "id": "10383043",
+                    "url": "https://edge.forgecdn.net/files/10524/248/obe-26.4-1.3.5.jar",
+                    "id": "10524248",
                     "parent_id": "1575743",
                     "hashes": {
-                        "sha1": "130fd2ca4197621bcd8b173576a4f41085c43422",
-                        "md5": "373f45e32df39e0f7e1ecc7d4c83fe03"
+                        "sha1": "961a893ba90a87851235afb7310806ce79083493",
+                        "md5": "539a55cd05e67c297f5dd0abfaa26924"
                     },
                     "required_dependencies": [
                         "306612"
                     ],
-                    "size": 286782,
-                    "date_published": "2026-12-17T13:55:25.813Z"
+                    "size": 291594,
+                    "date_published": "2026-12-22T12:42:08.827Z"
                 }
             ]
         },
@@ -956,7 +973,8 @@
                     "type": "modrinth",
                     "file_name": "sodium-fabric-0.9.4+mc26.4.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
@@ -977,7 +995,8 @@
                     "type": "curseforge",
                     "file_name": "sodium-fabric-0.9.4-mc26.4.jar",
                     "mc_versions": [
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
