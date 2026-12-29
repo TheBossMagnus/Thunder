@@ -1,8 +1,0 @@
-version:5136
-enableVsync:false
-graphicsPreset:"custom"
-entityShadows:false
-particles:1
-mipmapLevels:2
-simulationDistance:5
-maxFps:260
